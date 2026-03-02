@@ -1,0 +1,13 @@
+# Portal homepages (directories)
+https://faculty.fudan.edu.cn/
+https://faculty.sjtu.edu.cn/
+https://faculty.tongji.edu.cn/
+https://faculty.ecnu.edu.cn/
+
+# Recommended list-page seeds (these contain direct profile links)
+https://faculty.fudan.edu.cn/xyjslb.jsp?id=3211&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1013
+https://faculty.sjtu.edu.cn/xyjs_list.jsp?id=1801&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1011
+https://faculty.tongji.edu.cn/unit_teacherlist.jsp?id=3542&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1004
+
+# ECNU direct profile URL example
+https://faculty.ecnu.edu.cn/_s16/lm2/main.psp
